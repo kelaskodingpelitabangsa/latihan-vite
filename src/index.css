@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+/* CSS kustom atau variabel */
+@theme {
+  --font-sans: sans-serif, "Montserrat", "Playfair Display", system-ui;
+
+  --color-primary: #3b82f6;
+  --color-secondary: #d6101a;
+
+  --font-luxury: "Playfair Display", serif;
+}
